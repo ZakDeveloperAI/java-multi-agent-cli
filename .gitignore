@@ -1,0 +1,33 @@
+# Secrets - MAI committare
+.env
+*.env.local
+
+# Build output
+target/
+*.class
+*.jar
+dependency-reduced-pom.xml
+
+# Tool/IDE locali
+.claude/
+
+# Logs e dati runtime
+logs/
+*.log
+conversations/
+
+# Roba dello scolastico / materiali assignment (non miei)
+Final Project.pdf
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
